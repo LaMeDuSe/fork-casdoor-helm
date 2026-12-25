@@ -2522,6 +2522,16 @@ entries:
     - oci://registry-1.docker.io/casbin/casdoor-helm-charts-v2.6.0.tgz
     version: v2.6.0
   - apiVersion: v2
+    appVersion: 2.5.1
+    created: "2026-12-25T16:31:49.230712026Z"
+    description: A Helm chart for Kubernetes
+    digest: ac4a1335474e34f55f982fbef58686303e951e5d780fd0bf9da188ac4a2453d9
+    name: casdoor-helm-charts
+    type: application
+    urls:
+    - oci://registry.lameduse.cloud/restricted/casdoor-helm-charts-2.5.1.tgz
+    version: 2.5.1
+  - apiVersion: v2
     appVersion: 2.5.0
     created: "2026-12-24T13:22:28.809844685Z"
     description: A Helm chart for Kubernetes
@@ -7501,4 +7511,4 @@ entries:
     urls:
     - oci://registry-1.docker.io/casbin/casdoor-helm-charts-0.4.3.tgz
     version: 0.4.3
-generated: "2026-12-24T13:22:28.807097915Z"
+generated: "2026-12-25T16:31:49.229167383Z"
